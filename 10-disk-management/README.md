@@ -7,10 +7,20 @@ Managing disks and storage efficiently is crucial for system performance and sta
 
 ### Viewing Disk Information
 - `lsblk` – Display block devices
-- `fdisk -l` – List disk partitions
+- `fdisk -l` – List disk partitions - same info as lsblk but more info like 8gb you gave but only 7gb is there so other where 1gb went 
 - `blkid` – Show UUIDs of devices
 - `df -h` – Check disk space usage
 - `du -sh /path` – Show size of a directory
+
+to add volume - go to ec2 instance - volume - add volume - add ( very important thing here is make sure the ec2 instance location i mean zone and the volume you are creating zone should be same)
+check - volume state is available and status check is okay 
+click on the actions and attach volumes - select instance - device name - attach 
+
+
+mkdir -p /mnt/demo-volume  ==> temporay mou t dir (root)
+ls -ltr /mnt
+mkfs -t ext4 /dev/xvdf ==> make file system ext4 is filesystem /dev/xvdf is we are trying to format 
+mount /dev/xvdf /mnt/demo-volume/
 
 ### Partition Management
 - `fdisk /dev/sdX` – Create and manage partitions
