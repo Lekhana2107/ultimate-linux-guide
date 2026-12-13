@@ -6,13 +6,14 @@ Monitoring system resources is essential to ensure optimal performance, detect i
 ## Index of Commands Covered
 
 ### CPU and Memory Monitoring
-- `top` – Real-time system monitoring
-- `htop` – Interactive process viewer (requires installation)
-- `vmstat` – Report system performance statistics
-- `free -m` – Show memory usage
+- `top` – Real-time system monitoring (Very important command which gives cpu, memory utilization in real time)
+- `htop` – Interactive process viewer (requires installation) same as top but visually better than top     (nproc)
+- `vmstat` – Report system performance statistics - free memory is there or not cache and so many things 
+- `free -m` – Show memory usage - just for memory 
 
 ### Disk Monitoring
 - `df -h` – Check disk space usage
+- `du -sh` – Show disk usage of the dir you ae in.
 - `du -sh /path` – Show disk usage of a specific directory
 - `iostat` – Display CPU and disk I/O statistics
 
