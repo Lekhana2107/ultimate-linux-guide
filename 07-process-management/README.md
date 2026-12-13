@@ -6,8 +6,11 @@ A process is an instance of a running program. Linux provides multiple utilities
 ## Index of Commands Covered
 
 ### Viewing Processes
+
 - `ps aux` – View all running processes
-- `ps -u username` – View processes for a specific user
+  `ps aux | nl` – by using line number counting how many process are there or ps aux | wc -l
+  Interview question --> ps aux and ps -ef both gives the same output but only diff is ps aux gives memory utilization also whereas ps -ef doesn't give memory utilization 
+- `ps aux username` – View processes for a specific user
 - `ps -C processname` – Show a process by name
 - `pgrep processname` – Find a process by name and return its PID
 - `pidof processname` – Find the PID of a running program
@@ -57,6 +60,12 @@ Find a process by name and return its PID:
 ```bash
 pgrep processname
 ```
+search and kill
+ps aux | grep java
+```
+To ingore grep word in search
+ps aux | grep java | grep -v grep
+```
 
 ### Using `pidof`
 Find the PID of a running program:
@@ -81,6 +90,9 @@ kill -9 PID
 Kill all instances of a process:
 ```bash
 pkill -9 processname
+```
+search and kill
+ps aux | grep java
 ```
 
 ### Stopping & Resuming Processes
